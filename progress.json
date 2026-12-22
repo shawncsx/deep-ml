@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:30:02.924Z",
+  "generated_at": "2026-12-22T14:32:14.949Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -393,6 +393,19 @@
       "path": "problems/0042-implement-relu-activation-function",
       "first_solved_at": "2026-12-22T14:30:00.153Z",
       "last_pushed_at": "2026-12-22T14:30:00.153Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:22": {
+      "kind": "problem",
+      "id": "22",
+      "title": "Sigmoid Activation Function Understanding",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/22",
+      "path": "problems/0022-sigmoid-activation-function-understanding",
+      "first_solved_at": "2026-12-22T14:32:12.264Z",
+      "last_pushed_at": "2026-12-22T14:32:12.264Z",
       "language": "python",
       "lines": 6
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:14:23.224Z",
+  "generated_at": "2026-12-25T01:58:46.211Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -434,6 +434,19 @@
       "last_pushed_at": "2026-12-25T01:14:16.702Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:134": {
+      "kind": "problem",
+      "id": "134",
+      "title": "Compute Multi-class Cross-Entropy Loss",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/134",
+      "path": "problems/0134-compute-multi-class-cross-entropy-loss",
+      "first_solved_at": "2026-12-25T01:58:39.664Z",
+      "last_pushed_at": "2026-12-25T01:58:39.664Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }

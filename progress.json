@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:59:19.957Z",
+  "generated_at": "2026-12-27T08:10:34.203Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -447,6 +447,17 @@
       "last_pushed_at": "2026-12-25T01:59:13.293Z",
       "language": "python",
       "lines": 7
+    },
+    "math:43": {
+      "kind": "math",
+      "id": "43",
+      "title": "Model Selection: CV, AIC, and BIC",
+      "difficulty": "easy",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/43",
+      "path": "math/0043-model-selection-cv-aic-and-bic",
+      "first_solved_at": "2026-12-27T08:10:35.075Z",
+      "last_pushed_at": "2026-12-27T08:10:35.075Z"
     }
   }
 }

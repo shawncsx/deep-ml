@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:56:12.799Z",
+  "generated_at": "2026-12-27T12:25:12.942Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -495,6 +495,19 @@
       "last_pushed_at": "2026-12-27T09:56:13.393Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:372": {
+      "kind": "problem",
+      "id": "372",
+      "title": "Implement RMSNorm (Root Mean Square Layer Normalization)",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/372",
+      "path": "problems/0372-implement-rmsnorm-root-mean-square-layer-normalization",
+      "first_solved_at": "2026-12-27T12:25:16.035Z",
+      "last_pushed_at": "2026-12-27T12:25:16.035Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }

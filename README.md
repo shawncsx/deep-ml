@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**43** solved · 35 problems · 0 labs · 6 math · 2 intuition
+**44** solved · 35 problems · 0 labs · 6 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -64,6 +64,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-29 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
+| [Merge the most common pair](https://www.deep-ml.com/intuition/merge-common-pair) | easy | 2026-12-29 | [solution](intuition/merge-common-pair-merge-the-most-common-pair) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-28 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 
 ---

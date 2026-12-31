@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**66** solved · 47 problems · 0 labs · 16 math · 3 intuition
+**67** solved · 47 problems · 0 labs · 17 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -65,6 +65,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Back-Propagation: Deriving the Backward Pass for Logistic Units](https://www.deep-ml.com/math-problems/729) | easy | 2026-12-31 | [solution](math/0729-back-propagation-deriving-the-backward-pass-for-logistic-units) |
+| [Back-Propagation: Why the Weights Start Small and Random](https://www.deep-ml.com/math-problems/731) | easy | 2026-12-31 | [solution](math/0731-back-propagation-why-the-weights-start-small-and-random) |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-10-16 | [solution](math/0001-derivatives-and-gradients) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-27 | [solution](math/0018-descriptive-statistics) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-30 | [solution](math/0033-expectation-and-variance-algebra) |

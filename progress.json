@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:18:15.422Z",
+  "generated_at": "2026-12-31T09:07:43.152Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -826,6 +826,17 @@
       "path": "math/0730-back-propagation-updating-after-each-case-or-each-sweep-and-the-acceleration-term",
       "first_solved_at": "2026-12-31T08:18:16.829Z",
       "last_pushed_at": "2026-12-31T08:18:16.829Z"
+    },
+    "math:731": {
+      "kind": "math",
+      "id": "731",
+      "title": "Back-Propagation: Why the Weights Start Small and Random",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/731",
+      "path": "math/0731-back-propagation-why-the-weights-start-small-and-random",
+      "first_solved_at": "2026-12-31T09:07:44.495Z",
+      "last_pushed_at": "2026-12-31T09:07:44.495Z"
     }
   }
 }

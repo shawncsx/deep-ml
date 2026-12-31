@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:43:22.549Z",
+  "generated_at": "2026-12-31T03:05:31.585Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -789,6 +789,19 @@
       "last_pushed_at": "2026-12-31T02:43:24.317Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:2538": {
+      "kind": "problem",
+      "id": "2538",
+      "title": "Back-Propagation: The Forward and Backward Pass of a Layered Network",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2538",
+      "path": "problems/2538-back-propagation-the-forward-and-backward-pass-of-a-layered-network",
+      "first_solved_at": "2026-12-31T03:05:33.371Z",
+      "last_pushed_at": "2026-12-31T03:05:33.371Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }

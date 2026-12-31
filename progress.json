@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:06:32.919Z",
+  "generated_at": "2026-12-31T02:41:26.028Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -765,6 +765,17 @@
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2026-12-31T02:06:34.793Z",
       "last_pushed_at": "2026-12-31T02:06:34.793Z"
+    },
+    "math:729": {
+      "kind": "math",
+      "id": "729",
+      "title": "Back-Propagation: Deriving the Backward Pass for Logistic Units",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/729",
+      "path": "math/0729-back-propagation-deriving-the-backward-pass-for-logistic-units",
+      "first_solved_at": "2026-12-31T02:41:27.968Z",
+      "last_pushed_at": "2026-12-31T02:41:27.968Z"
     }
   }
 }

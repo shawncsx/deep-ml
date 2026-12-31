@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:41:33.884Z",
+  "generated_at": "2026-12-31T02:06:32.919Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -754,6 +754,17 @@
       "last_pushed_at": "2026-12-31T01:41:35.756Z",
       "language": "python",
       "lines": 13
+    },
+    "math:4": {
+      "kind": "math",
+      "id": "4",
+      "title": "Backpropagation and the Chain Rule",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/4",
+      "path": "math/0004-backpropagation-and-the-chain-rule",
+      "first_solved_at": "2026-12-31T02:06:34.793Z",
+      "last_pushed_at": "2026-12-31T02:06:34.793Z"
     }
   }
 }

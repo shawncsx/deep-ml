@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**59** solved · 43 problems · 0 labs · 13 math · 3 intuition
+**60** solved · 44 problems · 0 labs · 13 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -38,6 +38,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-21 | [solution](problems/0024-single-neuron) |
 | [Tensor Puzzle: First-Order Difference](https://www.deep-ml.com/problems/1275) | easy | 2026-12-27 | [solution](problems/1275-tensor-puzzle-first-order-difference) |
 | [Tensor Puzzle: Ones Vector from First Principles](https://www.deep-ml.com/problems/1268) | easy | 2026-12-27 | [solution](problems/1268-tensor-puzzle-ones-vector-from-first-principles) |
+| [The McCulloch-Pitts Neuron: Synapse Counts, a Threshold and an Absolute Veto](https://www.deep-ml.com/problems/2484) | easy | 2026-12-31 | [solution](problems/2484-the-mcculloch-pitts-neuron-synapse-counts-a-threshold-and-an-absolute-veto) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-06-17 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-29 | [solution](problems/0121-vector-element-wise-sum) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-12-29 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:25:07.418Z",
+  "generated_at": "2026-12-31T01:41:33.884Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -741,6 +741,19 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-30T14:25:10.436Z",
       "last_pushed_at": "2026-12-30T14:25:10.436Z"
+    },
+    "problem:2484": {
+      "kind": "problem",
+      "id": "2484",
+      "title": "The McCulloch-Pitts Neuron: Synapse Counts, a Threshold and an Absolute Veto",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2484",
+      "path": "problems/2484-the-mcculloch-pitts-neuron-synapse-counts-a-threshold-and-an-absolute-veto",
+      "first_solved_at": "2026-12-31T01:41:35.756Z",
+      "last_pushed_at": "2026-12-31T01:41:35.756Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }

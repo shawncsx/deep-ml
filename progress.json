@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:28:41.617Z",
+  "generated_at": "2026-12-31T08:18:15.422Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -815,6 +815,17 @@
       "last_pushed_at": "2026-12-31T03:28:43.089Z",
       "language": "python",
       "lines": 22
+    },
+    "math:730": {
+      "kind": "math",
+      "id": "730",
+      "title": "Back-Propagation: Updating After Each Case or Each Sweep, and the Acceleration Term",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/730",
+      "path": "math/0730-back-propagation-updating-after-each-case-or-each-sweep-and-the-acceleration-term",
+      "first_solved_at": "2026-12-31T08:18:16.829Z",
+      "last_pushed_at": "2026-12-31T08:18:16.829Z"
     }
   }
 }

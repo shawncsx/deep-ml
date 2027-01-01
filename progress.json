@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:05:17.417Z",
+  "generated_at": "2027-01-01T14:39:31.769Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -850,6 +850,17 @@
       "last_pushed_at": "2027-01-01T14:05:17.409Z",
       "language": "python",
       "lines": 31
+    },
+    "math:683": {
+      "kind": "math",
+      "id": "683",
+      "title": "Adam's Step Size: The Alpha Bound, the Lone Spike and the Folded Step",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/683",
+      "path": "math/0683-adam-s-step-size-the-alpha-bound-the-lone-spike-and-the-folded-step",
+      "first_solved_at": "2027-01-01T14:39:31.504Z",
+      "last_pushed_at": "2027-01-01T14:39:31.504Z"
     }
   }
 }

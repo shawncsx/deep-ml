@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**67** solved · 47 problems · 0 labs · 17 math · 3 intuition
+**68** solved · 48 problems · 0 labs · 17 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Backpropagation Gradients for a Dense Layer](https://www.deep-ml.com/problems/1076) | medium | 2026-12-31 | [solution](problems/1076-backpropagation-gradients-for-a-dense-layer) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-06-17 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-06-19 | [solution](problems/0214-chain-rule-for-composite-functions) |
+| [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2027-01-01 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement K-Nearest Neighbors](https://www.deep-ml.com/problems/173) | medium | 2026-12-15 | [solution](problems/0173-implement-k-nearest-neighbors) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-27 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [Jacobian Matrix Calculation](https://www.deep-ml.com/problems/202) | medium | 2026-06-21 | [solution](problems/0202-jacobian-matrix-calculation) |

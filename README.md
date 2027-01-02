@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**70** solved · 48 problems · 0 labs · 19 math · 3 intuition
+**71** solved · 48 problems · 0 labs · 20 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -67,6 +67,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Back-Propagation: Deriving the Backward Pass for Logistic Units](https://www.deep-ml.com/math-problems/729) | easy | 2026-12-31 | [solution](math/0729-back-propagation-deriving-the-backward-pass-for-logistic-units) |
 | [Back-Propagation: Why the Weights Start Small and Random](https://www.deep-ml.com/math-problems/731) | easy | 2026-12-31 | [solution](math/0731-back-propagation-why-the-weights-start-small-and-random) |
+| [Batch Statistics or Layer Statistics: Who an Example Is Normalized By](https://www.deep-ml.com/math-problems/707) | easy | 2027-01-02 | [solution](math/0707-batch-statistics-or-layer-statistics-who-an-example-is-normalized-by) |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-10-16 | [solution](math/0001-derivatives-and-gradients) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-27 | [solution](math/0018-descriptive-statistics) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-30 | [solution](math/0033-expectation-and-variance-algebra) |

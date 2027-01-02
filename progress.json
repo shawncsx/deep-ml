@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:02:52.437Z",
+  "generated_at": "2027-01-02T08:53:29.012Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -872,6 +872,17 @@
       "path": "math/0132-adam-bias-correction",
       "first_solved_at": "2027-01-02T02:02:51.595Z",
       "last_pushed_at": "2027-01-02T02:02:51.595Z"
+    },
+    "math:707": {
+      "kind": "math",
+      "id": "707",
+      "title": "Batch Statistics or Layer Statistics: Who an Example Is Normalized By",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/707",
+      "path": "math/0707-batch-statistics-or-layer-statistics-who-an-example-is-normalized-by",
+      "first_solved_at": "2027-01-02T08:53:27.780Z",
+      "last_pushed_at": "2027-01-02T08:53:27.780Z"
     }
   }
 }

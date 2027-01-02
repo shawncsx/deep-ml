@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**69** solved · 48 problems · 0 labs · 18 math · 3 intuition
+**70** solved · 48 problems · 0 labs · 19 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -76,6 +76,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Model Selection: CV, AIC, and BIC](https://www.deep-ml.com/math-problems/43) | easy | 2026-12-27 | [solution](math/0043-model-selection-cv-aic-and-bic) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-30 | [solution](math/0019-probability-fundamentals) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-10-16 | [solution](math/0007-vector-operations) |
+| [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2027-01-02 | [solution](math/0132-adam-bias-correction) |
 | [Adam's Step Size: The Alpha Bound, the Lone Spike and the Folded Step](https://www.deep-ml.com/math-problems/683) | medium | 2027-01-01 | [solution](math/0683-adam-s-step-size-the-alpha-bound-the-lone-spike-and-the-folded-step) |
 | [Back-Propagation: Updating After Each Case or Each Sweep, and the Acceleration Term](https://www.deep-ml.com/math-problems/730) | medium | 2026-12-31 | [solution](math/0730-back-propagation-updating-after-each-case-or-each-sweep-and-the-acceleration-term) |
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-31 | [solution](math/0004-backpropagation-and-the-chain-rule) |
